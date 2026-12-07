@@ -4,7 +4,7 @@ cardWrappers.forEach((cardWrapper) => {
   ScrollTrigger.create({
     trigger: cardWrapper,
     toggleClass: "active",
-    start: "top 90%",
+    start: "top 95%",
     end: "top 5%",
   });
 });
